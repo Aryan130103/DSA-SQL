@@ -136,6 +136,7 @@ Graph learning progress
 | [0064-minimum-path-sum](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0066-plus-one/) | Easy |
 | [0068-text-justification](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0068-text-justification/) | Hard |
+| [0073-set-matrix-zeroes](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0079-word-search/) | Medium |
@@ -301,6 +302,7 @@ Graph learning progress
 | [0048-rotate-image](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0048-rotate-image/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0064-minimum-path-sum/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0074-search-a-2d-matrix/) | Medium |
 | [0079-word-search](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0085-maximal-rectangle/) | Hard |
@@ -475,6 +477,7 @@ Graph learning progress
 | [0036-valid-sudoku](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0037-sudoku-solver/) | Hard |
 | [0049-group-anagrams](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0049-group-anagrams/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0076-minimum-window-substring/) | Hard |
 | [0126-word-ladder-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0127-word-ladder/) | Hard |
