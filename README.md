@@ -728,6 +728,7 @@ Graph learning progress
 | [0005-longest-palindromic-substring](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0015-3sum/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
@@ -1253,6 +1254,7 @@ Graph learning progress
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0002-add-two-numbers/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0023-merge-k-sorted-lists](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0023-merge-k-sorted-lists/) | Hard |
 | [0025-reverse-nodes-in-k-group](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0025-reverse-nodes-in-k-group/) | Hard |
 | [0061-rotate-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0061-rotate-list/) | Medium |
