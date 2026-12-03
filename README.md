@@ -732,6 +732,7 @@ Graph learning progress
 | [0027-remove-element](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0042-trapping-rain-water/) | Hard |
+| [0061-rotate-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0061-rotate-list/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0125-valid-palindrome/) | Easy |
@@ -1254,6 +1255,7 @@ Graph learning progress
 | [0002-add-two-numbers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0002-add-two-numbers/) | Medium |
 | [0023-merge-k-sorted-lists](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0023-merge-k-sorted-lists/) | Hard |
 | [0025-reverse-nodes-in-k-group](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0025-reverse-nodes-in-k-group/) | Hard |
+| [0061-rotate-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0143-reorder-list/) | Medium |
