@@ -34,7 +34,7 @@ public:
                 int nrow=r+dr[k];
                 int ncol=c+dc[k];
                 if(nrow>=0 && ncol>=0 && nrow<n && ncol<m && !vis[nrow][ncol] && grid[nrow][ncol]==1){
-                    vis[nrow][ncol]=2;
+                    vis[nrow][ncol]=1;
                     q.push({time+1,{nrow,ncol}});
                     cnt++;
                 }
