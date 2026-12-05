@@ -1464,4 +1464,8 @@ Graph learning progress
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Bridge (Graph)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/1192-critical-connections-in-a-network/) | Hard |
 <!---LeetCode Topics End-->
