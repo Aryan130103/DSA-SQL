@@ -17,7 +17,6 @@ public:
                 s[j++]=tolower(s[i]);
         }
         s.resize(j);
-        cout<<s;
         return f(s);
     }
 };
