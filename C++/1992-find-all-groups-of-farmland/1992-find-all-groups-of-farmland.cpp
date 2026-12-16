@@ -1,5 +1,5 @@
 class Solution {
-    int dr[4]={1,0,-1,0};
+    int dr[4]={-1,0,1,0};
     int dc[4]={0,1,0,-1};
     int m,n;
 private:
