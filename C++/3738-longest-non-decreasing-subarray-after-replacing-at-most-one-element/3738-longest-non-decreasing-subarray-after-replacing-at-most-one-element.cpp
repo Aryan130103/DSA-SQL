@@ -2,7 +2,7 @@ class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
         int n=nums.size();
-        int l=0,len=1,curr=0,bad=-1;
+        int l=0,len=1,curr=0,bad=0;
 
         for(int r=1;r<n;r++){
             if(nums[r]<nums[r-1]){
