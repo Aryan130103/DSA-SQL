@@ -7,7 +7,7 @@ public:
         int l=0,mid=k-1,r=n-1;
         for(int i=l;i<=mid;i++) curr+=nums[i];
 
-        maxx=max(maxx,curr);
+        maxx=curr;
         while(mid>=0){
             curr-=nums[mid];
             curr+=nums[r];
