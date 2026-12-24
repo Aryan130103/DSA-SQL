@@ -208,6 +208,7 @@ Graph learning progress
 | [0540-single-element-in-a-sorted-array](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0540-single-element-in-a-sorted-array/) | Medium |
 | [0542-01-matrix](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0560-subarray-sum-equals-k/) | Medium |
+| [0605-can-place-flowers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0605-can-place-flowers/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0643-maximum-average-subarray-i/) | Easy |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0673-number-of-longest-increasing-subsequence/) | Medium |
@@ -1036,6 +1037,7 @@ Graph learning progress
 | [0134-gas-station](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0135-candy/) | Hard |
 | [0455-assign-cookies](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0455-assign-cookies/) | Easy |
+| [0605-can-place-flowers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0605-can-place-flowers/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0678-valid-parenthesis-string/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0767-reorganize-string](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0767-reorganize-string/) | Medium |
