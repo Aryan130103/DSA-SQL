@@ -701,6 +701,7 @@ Graph learning progress
 | [0231-power-of-two](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0268-missing-number/) | Easy |
 | [0273-integer-to-english-words](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0273-integer-to-english-words/) | Hard |
+| [0319-bulb-switcher](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0367-valid-perfect-square/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0368-largest-divisible-subset/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0371-sum-of-two-integers/) | Medium |
@@ -1529,4 +1530,8 @@ Graph learning progress
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
