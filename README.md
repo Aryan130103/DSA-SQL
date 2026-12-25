@@ -18,6 +18,7 @@ Graph learning progress
 | [0417-pacific-atlantic-water-flow](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0417-pacific-atlantic-water-flow/) | Medium |
 | [0472-concatenated-words](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0472-concatenated-words/) | Hard |
 | [0547-number-of-provinces](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0672-bulb-switcher-ii/) | Medium |
 | [0695-max-area-of-island](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0721-accounts-merge/) | Medium |
 | [0733-flood-fill](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0733-flood-fill/) | Easy |
@@ -57,6 +58,7 @@ Graph learning progress
 | [0417-pacific-atlantic-water-flow](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0417-pacific-atlantic-water-flow/) | Medium |
 | [0542-01-matrix](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0672-bulb-switcher-ii/) | Medium |
 | [0695-max-area-of-island](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0721-accounts-merge/) | Medium |
 | [0733-flood-fill](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/0733-flood-fill/) | Easy |
@@ -713,6 +715,7 @@ Graph learning progress
 | [0486-predict-the-winner](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0672-bulb-switcher-ii/) | Medium |
 | [0788-rotated-digits](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0877-stone-game/) | Medium |
@@ -998,6 +1001,7 @@ Graph learning progress
 | [0371-sum-of-two-integers](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0371-sum-of-two-integers/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0461-hamming-distance](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0461-hamming-distance/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/1386-cinema-seat-allocation/) | Medium |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Aryan130103/DSA-C-Graphs/tree/main/C++/1863-sum-of-all-subset-xor-totals/) | Easy |
